@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Calendar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Hermes Calendar</h1>
+<p class="sub">znz が自分で使うための、個人用のカレンダーの道具です。一般の方向けには提供していません。<br>
+A personal tool used only by its developer (znz). It is not offered to the public.</p>
+<nav><a href="privacy.html">プライバシーポリシー（Privacy Policy）</a><a href="terms.html">利用規約（Terms of Service）</a></nav>
+
+<h2>何をするものか</h2>
+<p>自宅のサーバーで動く AI アシスタント（Hermes Agent）から、自分の Google カレンダーにつなぎ、チャットアプリ Telegram で次のことをします。</p>
+<ul>
+<li>予定を見る（今日・明日・来週など）</li>
+<li>予定を足す・変える・消す。<strong>AI は案を出すだけです。</strong>利用者本人が確認のボタンを押したときにだけ、カレンダーに反映されます。</li>
+<li>朝 7 時に、今日の予定をまとめて知らせる</li>
+<li>夜 8 時に、明日の予定のうち準備が要りそうなもの（持ち物、やっておくこと）を知らせる</li>
+</ul>
+
+<h2>使う権限</h2>
+<ul>
+<li><code>calendar.events.owned</code>：自分が持っているカレンダーの予定を読み書きする</li>
+<li><code>calendar.calendarlist.readonly</code>：カレンダーの一覧を読む</li>
+</ul>
+<p>予定に参加者を付けたり、招待のメールを送ったりはしません。</p>
+
+<h2>What it does (English)</h2>
+<p>Hermes Calendar connects the developer's own Google Calendar to a self-hosted AI assistant (Hermes Agent) and the Telegram app. It lists events, sends a morning summary and next-day preparation notes, and proposes adding, changing or deleting events. Changes are applied only when the user presses a confirmation button. It does not add attendees or send invitations.</p>
+
+<footer>Hermes Calendar ／ 作成：znz ／ 2026-12-09</footer>
+</body>
+</html>
